@@ -1,0 +1,28 @@
+@import '../../estilo.css';
+
+.container {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	min-height: 70vh;
+}
+
+.editar-form {
+	background: linear-gradient(135deg, #232526 0%, #414345 100%);
+	border-radius: 12px;
+	padding: 24px;
+	box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+	margin-bottom: 24px;
+	color: #f5f5f5;
+	text-align: center;
+}
+
+.mensagem-editar {
+	color: #ffb347;
+	background: #232526;
+	border-radius: 8px;
+	padding: 12px;
+	margin-top: 16px;
+	text-align: center;
+}

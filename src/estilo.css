@@ -1,0 +1,139 @@
+/* Estilo global inspirado no site eggnsemulator.com */
+body {
+  background: linear-gradient(135deg, #2c2c2c 0%, #3e3e3e 100%); /* Gradiente de cinza escuro */
+  font-family: 'Montserrat', 'Segoe UI', Arial, sans-serif;
+  color: #f5f5f5;
+  margin: 0;
+  min-height: 100vh;
+}
+
+h1, h2, h3 {
+  font-family: 'Montserrat', 'Segoe UI', Arial, sans-serif;
+  color: #b0b0b0; /* Cinza claro para títulos */
+  margin-bottom: 16px;
+}
+
+a {
+  color: #b0b0b0; /* Link em cinza */
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+a:hover {
+  color: #d3d3d3; /* Cor de hover mais clara */
+}
+
+.container {
+  max-width: 500px;
+  margin: 40px auto;
+  background: rgba(44, 44, 54, 0.95); /* Cinza escuro com transparência */
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.3);
+  padding: 32px 24px;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0 16px 0;
+  border: none;
+  border-radius: 8px;
+  background: #444444; /* Cinza escuro para inputs */
+  color: #f5f5f5;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+input:focus, select:focus, textarea:focus {
+  outline: 2px solid #b0b0b0; /* Cor de foco mais clara */
+}
+
+button {
+  background: linear-gradient(90deg, #b0b0b0 0%, #d3d3d3 100%); /* Gradiente de cinza */
+  color: #232526; /* Texto escuro */
+  border: none;
+  border-radius: 8px;
+  padding: 12px 32px;
+  font-size: 1rem;
+  font-family: 'Montserrat', 'Segoe UI', Arial, sans-serif;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  transition: background 0.2s, color 0.2s;
+}
+
+button:hover {
+  background: linear-gradient(90deg, #d3d3d3 0%, #b0b0b0 100%); /* Inverte o gradiente no hover */
+  color: #232526;
+}
+
+.card {
+  background: #444444; /* Cinza escuro para cards */
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.center {
+  text-align: center;
+}
+
+.logo {
+  display: block;
+  margin: 0 auto 24px auto;
+  width: 120px;
+}
+
+/* index.php estilo inicial */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: linear-gradient(120deg, #333333, #111111); /* Gradiente escuro de preto e cinza */
+  color: #31acff;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  background: #444444; /* Cinza escuro */
+  color: #20aafa; /* Texto claro */
+  padding: 30px;
+  border-radius: 12px;
+  width: 400px;
+  box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 15px;
+  color: #ff0606; /* Título em cinza claro */
+}
+
+p {
+  margin-bottom: 20px;
+  font-size: 16px;
+}
+
+.btn {
+  display: block;
+  padding: 12px;
+  margin: 8px 0;
+  background: #666666; /* Cinza médio para botão */
+  color: #fff;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  text-decoration: none;
+}
+
+.btn:hover {
+  background: #444444; /* Cinza mais escuro no hover */
+}
